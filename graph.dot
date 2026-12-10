@@ -1,0 +1,13 @@
+graph G {
+  "Calculus" [style=filled, fillcolor=lightblue];
+  "Discrete" [style=filled, fillcolor=lightblue];
+  "Human Rights" [style=filled, fillcolor=lightblue];
+  "Intro CS" [style=filled, fillcolor=lightgreen];
+  "Linear" [style=filled, fillcolor=lightgreen];
+  "Programming" [style=filled, fillcolor=lightgreen];
+  "Calculus" -- "Intro CS";
+  "Calculus" -- "Linear";
+  "Discrete" -- "Linear";
+  "Discrete" -- "Programming";
+  "Human Rights" -- "Programming";
+}
